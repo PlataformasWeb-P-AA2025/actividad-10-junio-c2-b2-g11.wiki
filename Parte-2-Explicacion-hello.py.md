@@ -16,3 +16,5 @@ Su lógica se puede resumir en tres partes:
    - El usuario escribe un nuevo nombre, hace clic en Enviar y recibe la versión actualizada de la página en la misma ruta, sin redirecciones adicionales.
 
 ---
+¿Funcionamiento del Codigo?
+![imagen](https://github.com/user-attachments/assets/264c065e-319f-498f-aea3-c4b5f22155bf)
